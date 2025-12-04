@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Advanced Calculator</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <div class="calculator">
+        <input type="text" id="display" readonly value="0" />
+        <div class="buttons">
+          <!-- Scientific functions row -->
+          <button data-value="sin">sin</button>
+          <button data-value="cos">cos</button>
+          <button data-value="tan">tan</button>
+          <button data-value="log">log</button>
+          <button data-value="ln">ln</button>
+          <button data-value="sqrt">√</button>
+
+          <!-- Memory functions row -->
+          <button data-value="MC">MC</button>
+          <button data-value="MR">MR</button>
+          <button data-value="MS">MS</button>
+          <button data-value="M+">M+</button>
+          <button data-value="π">π</button>
+          <button data-value="e">e</button>
+
+          <!-- Numbers and basic operations -->
+          <button>7</button>
+          <button>8</button>
+          <button>9</button>
+          <button data-value="⌫">⌫</button>
+          <button data-value="CE">CE</button>
+          <button data-value="C">C</button>
+
+          <button>4</button>
+          <button>5</button>
+          <button>6</button>
+          <button data-value="x²">x²</button>
+          <button data-value="xʸ">xʸ</button>
+          <button data-value="%">%</button>
+
+          <button>1</button>
+          <button>2</button>
+          <button>3</button>
+          <button data-value="1/x">1/x</button>
+          <button data-value="±">±</button>
+          <button data-value="!">!</button>
+
+          <button>0</button>
+          <button>.</button>
+          <button>=</button>
+          <button>+</button>
+          <button>-</button>
+          <button>*</button>
+
+          <!-- Last row -->
+          <button>/</button>
+          <button data-value="(">(</button>
+          <button data-value=")">)</button>
+          <button colspan="3" class="equals">=</button>
+        </div>
+      </div>
+      <div id="history" class="history-panel">
+        <h3>History</h3>
+      </div>
+    </div>
+    <script src="dist/app.js"></script>
+  </body>
+</html>
