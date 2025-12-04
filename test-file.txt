@@ -1,0 +1,9 @@
+Test file created to reproduce GitHub CLI hanging issue.
+
+This file will be used to:
+1. Create a commit
+2. Create a test branch
+3. Attempt to create a PR using gh CLI
+4. Monitor if the command hangs
+
+Timestamp: 2025-12-04 11:18:00
